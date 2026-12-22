@@ -78,10 +78,12 @@ The project uses publicly available statistical data from official national and 
 ## Project Structure
 
 ```text
-Portfolio_Project_AGriculture/
+Portfolio_Project_Agriculture/
 ├── analysis/
 ├── dashboard/
 ├── data/
+│   ├── raw/
+│   └── processed/
 ├── docs/
 ├── images/
 ├── reports/
