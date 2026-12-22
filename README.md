@@ -4,29 +4,19 @@
 
 ### A Comparative Analysis of Soft Wheat, Barley and Potato Markets
 
-## 1. Project Overview
+## 1 Project Overview
 
-Agricultural markets are increasingly exposed to external shocks, including extreme weather events, geopolitical tensions, disruptions to international trade, and fluctuations in energy and input costs.
+**Problem.**<br> Agricultural markets are exposed to external shocks that can disrupt supply chains, increase price volatility, and affect domestic production and trade. However, the effects of these shocks may differ across agricultural commodities, as markets vary in their vulnerability and capacity to adjust to changing conditions. Comparing soft wheat, barley, and potato markets in Germany can provide insights into these differences and their implications for market resilience.
 
-This project examines the resilience of three important agricultural commodity markets in Germany:
+**Goal.**<br> Analyze the economic mechanisms of selected agricultural commodities across three dimensions and throughout the pre-crisis, crisis, and post-crisis phases to answer the following research questions.
 
-- Soft wheat
-- Barley
-- Potatoes
+1. Availability and Supply Balance. How do domestic production, imports, exports, stocks, and domestic use change?
+2. Price Stability. How do the three agricultural markets differ in their vulnerability to external shocks and their capacity to adapt?
+3. Adjustment and Recovery. How do supply balances and prices evolve during and after crises, and how quickly do they return toward pre-crisis conditions?
 
-The objective is to investigate how these markets respond to external disruptions and how their development differs across commodities.
+**Approach.**<br> Data collection and preparation, exploratory analysis, and visualisation of market and price dynamics, as well as international trade dependencies, to investigate shock magnitude, response timing, shock duration, and recovery patterns.
 
-The analysis focuses on three dimensions of market resilience:
-
-1. **Availability and supply balance** – changes in domestic production, imports, exports, and overall supply.
-2. **Price stability** – price movements, volatility, and the effects of external shocks.
-3. **Market adjustment and recovery** – how agricultural markets adapt to changing conditions and recover from disruptions.
-
-The project follows a data-driven analytical approach, combining data collection, data preparation, exploratory data analysis (EDA), statistical analysis, and visualization.
-
-International trade dependencies are also considered to assess the extent to which external developments may affect domestic agricultural markets.
-
-## 2. Conceptual Framework: Agricultural Market Risks
+## 2 Conceptual Framework: Agricultural Market Risks
 
 Agricultural market resilience is influenced by several interconnected risk categories. The following framework provides the conceptual basis for the analysis.
 
@@ -44,7 +34,7 @@ This classification is an analytical synthesis based on established research and
 
 Relevant conceptual references include publications by the OECD and the Food and Agriculture Organization of the United Nations (FAO).
 
-## 3. Historical Context: Selected Events Affecting Agricultural Markets
+## 3 Historical Context: Selected Events Affecting Agricultural Markets
 
 The following events provide historical context for the analysis. They illustrate different types of shocks that may influence agricultural production, prices, trade, and input costs.
 
@@ -64,7 +54,7 @@ The following events provide historical context for the analysis. They illustrat
 
 These events are included as contextual reference points. Their effects on individual commodities are not assumed to be identical and must be assessed using the relevant market data.
 
-## 4. Data Sources
+## 4 Data Sources
 
 The analysis uses data from official statistical and institutional sources wherever possible.
 
@@ -81,7 +71,7 @@ The principal sources include:
 
 Data availability, definitions, and reporting periods vary between sources. Therefore, individual indicators are interpreted in the context of their respective statistical methodologies.
 
-## 5. Data Preparation and Quality
+## 5 Data Preparation and Quality
 
 The prepared dataset contains **1,646 records** across the three agricultural commodities:
 
@@ -108,7 +98,7 @@ The following data preparation principles are applied:
 
 Missing values and differences in statistical coverage must be considered when interpreting the results. The absence of imputation does not imply that the dataset is free of missing observations.
 
-## 6. Analytical Approach
+## 6 Analytical Approach
 
 The project follows a structured analytical workflow:
 
@@ -121,7 +111,7 @@ The project follows a structured analytical workflow:
 
 The objective is to identify differences in the way the three commodity markets respond to changing economic and environmental conditions.
 
-## 7. Repository Structure
+## 7 Repository Structure
 
 The repository is organized into separate directories for analysis, documentation, visualization, and source code.
 
@@ -150,7 +140,7 @@ Agriculture_Crisis_Resilience/
 
 These directories may exist on the local development machine but are not part of the tracked repository structure.
 
-## 8. Technologies and Tools
+## 8 Technologies and Tools
 
 The project uses the following tools and technologies:
 
@@ -164,7 +154,7 @@ The project uses the following tools and technologies:
 
 The exact dependencies and project configuration are maintained in `pyproject.toml` and `uv.lock`.
 
-## 9. Project Status
+## 9 Project Status
 
 The repository contains the project documentation, analytical notebooks, source code, and supporting materials.
 
@@ -179,7 +169,7 @@ Further development may include:
 
 Results and conclusions should be interpreted in relation to the data coverage, definitions, and limitations of the underlying sources.
 
-## 10. Author
+## 10 Author
 
 **Agricultural and Food Economist**
 
