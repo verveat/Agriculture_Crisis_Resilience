@@ -79,8 +79,6 @@ The project uses publicly available statistical data from official national and 
 
 ```text
 Portfolio_Project_AGriculture/
-├── .venv/
-├── .vscode/
 ├── analysis/
 ├── dashboard/
 ├── data/
@@ -93,7 +91,6 @@ Portfolio_Project_AGriculture/
 ├── .python-version
 ├── pyproject.toml
 ├── README.md
-├── Test.ipynb
 └── uv.lock
 ```
 
