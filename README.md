@@ -2,7 +2,7 @@
 
 # Agricultural Market Resilience in Germany
 
-### A Comparative Analysis of Soft Wheat, Barley, and Potato Markets
+### A Comparative Analysis of Soft Wheat, Barley and Potato Markets
 
 ## 1. Project Overview
 
