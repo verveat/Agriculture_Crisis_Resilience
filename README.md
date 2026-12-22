@@ -169,19 +169,6 @@ The project follows a structured workflow from data collection to analysis and p
 The `docs/` directory documents the data, methods, and technical decisions, while `reports/` presents the analytical results and conclusions.
 
 
-## Project Status
-
-🟢 Project Concept  
-🟢 Data Collection  
-🟢 Data Exploration  
-🟢 Data Cleaning and Preparation  
-🟡 Data Analysis  
-🟡 Data Visualisation  
-🔴 Final Report and Insights
-
-**Legend:** 🟢 Completed 🟡 In Progress 🔴 Not Started
-
-
 # Author
 
 Agricultural and Food Economist. 
