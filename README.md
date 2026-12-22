@@ -58,9 +58,6 @@ There is no single universally applicable classification of all crises affecting
 
 *Framework source: OECD (2020),* *Strengthening Agricultural Resilience in the Face of Multiple Risks*. *[https://doi.org/10.1787/2250453e-en](https://doi.org/10.1787/2250453e-en)*
 
-
-## Data Sources
-
 ## Data Sources
 
 The project uses publicly available statistical data from official national and international institutions.
