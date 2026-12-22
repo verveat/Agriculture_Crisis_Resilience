@@ -1,8 +1,5 @@
 ![Banner](images/readme_banner_github.png)
 
-Readme Projektidee
-
-![Banner](images/readme_banner_github.png)
 
 # Agricultural Market Resilience in Germany
 
