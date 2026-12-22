@@ -61,51 +61,21 @@ There is no single universally applicable classification of all crises affecting
 
 ## Data Sources
 
-### 1. Availability and Supply Balance
+## Data Sources
 
-This dimension uses publicly available official statistics for Germany.
+The project uses publicly available statistical data from official national and international institutions.
 
-**BMELH – Official Agricultural Statistics (Production Balance, Market Balance, Overall Balance, Financial Year, 2011-2025)**
+| Institution | Data Source | Coverage |
+|---|---|---|
+| BLE | [Agricultural Supply Balances](https://open-data.ble.de/dataset/versorgungsbilanz-getreide) · [Potatoes](https://open-data.ble.de/dataset/versorgungsbilanz-kartoffeln) | 1991–2025 |
+| Destatis | [Agricultural Production Statistics](https://genesis.destatis.de/datenbank/online/url/fb99c6a2) | 2010–2026 |
+| Destatis | [Foreign Trade Statistics](https://genesis.destatis.de/datenbank/online/url/aeb0bf5d) | 2008–2025 |
+| Destatis | [Agricultural Price Indices](https://genesis.destatis.de/datenbank/online/url/465076c8) | 1991–2026 |
+| BMELH | [Agricultural Producer Prices](https://bmel-statistik.de/preise/absolute-agrarpreise) | 2009–2024 |
+| FAOSTAT | [Agricultural Producer Prices](https://www.fao.org/faostat/en/#data/PP) | 1991–2026 |
+| Destatis | [Agricultural Input Price Indices](https://genesis.destatis.de/datenbank/online/url/a049c6fc) | 1991–2026 |
 
-[*Soft Wheat - Barley Supply Balance*](https://www.bmel-statistik.de/ernaehrung/versorgungsbilanzen/getreide) | [*Potato Supply Balance*](https://www.bmel-statistik.de/ernaehrung/versorgungsbilanzen/kartoffeln)
-
-**BLE – Open Data (Overall supply balance, Financial Year, 1991-2025)**
-
-[*Soft Wheat - Barley Supply Balance*](https://open-data.ble.de/dataset/versorgungsbilanz-getreide) | [*Potato Supply Balance*](https://open-data.ble.de/dataset/versorgungsbilanz-kartoffeln)
-
-*Data quality note: The combined dataset contains 1,646 records: 578 for barley, 490 for potatoes, and 578 for soft wheat. The differences in record counts were checked against the original source data and were confirmed to exist in the raw data. Therefore, the differences were not caused by the data consolidation process. Missing values are retained for further investigation rather than being automatically replaced or removed. The dataset contains 17 records per year for barley and soft wheat and 14 records per year for potatoes. A comparison of balance positions for the financial year 1991/92 showed that the product balances differ in their structure and include product-specific positions and differently named categories. The differences in record counts were also verified against the original source data. No records have been deleted, and no missing values have been replaced. The original data structure is retained for further analysis.*
-
-**DESTATIS - Harvest and Farm Report (Area under Cultivation, Production, Yield, Year, 2010-2026)**
-
-[*Winter Wheat - Spring Wheat - Winter Barley - Summer Barley - Potato*](https://genesis.destatis.de/datenbank/online/url/fb99c6a2)
-
-**DESTATIS - Foreign Trade Statistics (Monthly, 2008-2025)**
-
-[*Foreign Trade Wheat and Meslin - Barley - Potato*](https://genesis.destatis.de/datenbank/online/url/aeb0bf5d)
-
-**Methodological references**
-
-**Agricultural commodity balances:** [BMEL – Grundlagen der Versorgungsbilanzen](https://www.bmel-statistik.de/ernaehrung/versorgungsbilanzen/grundlagen)
-
-**Foreign trade product classification:** [Destatis – Warenverzeichnis für die Außenhandelsstatistik](https://www.destatis.de/DE/Methoden/Klassifikationen/Aussenhandel/warenverzeichnis-aussenhandel.html)
-
-### 2. Price Stability
-
-**DESTATIS - Price Index (Monthly, 2020=100, 1991-2026)**
-
-[*Price Index Bread Wheat - Feed Wheat - Feed Barley - Malting Barley - Seed Potato - Ware Potato*](https://genesis.destatis.de/datenbank/online/url/465076c8)
-
-**BMELH - Agricultural Producer Prices (Year, 2009-2024)**
-
-[*Soft Wheat - Barley - Malting Barley - Ware Potato*](https://bmel-statistik.de/preise/absolute-agrarpreise?utm_source=chatgpt.com)
-
-**FAOSTAT - AGricultural Producer Prices (Monthly, 1991-2026)**
-
-[*Wheat - Barley - Potato*](https://www.fao.org/faostat/en/#data/PP)
-
-**DESTATIS - Purchase Price Indices of Agricultural Inputs (Quarterly, 2020=100, 1991-2026)**
-
-[*Energy and Lubricants - Fertiliser*](https://genesis.destatis.de/datenbank/online/url/a049c6fc)
+*Note: Data availability and reporting periods vary by source and indicator. All sources are publicly accessible through the respective institutions.*
 
 
 ## Project Structure
