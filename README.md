@@ -65,12 +65,6 @@ The project uses publicly available statistical data from official national and 
 | Institution | Data Source | Coverage |
 |---|---|---|
 | BLE | [Agricultural Supply Balances](https://open-data.ble.de/dataset/versorgungsbilanz-getreide) · [Potatoes](https://open-data.ble.de/dataset/versorgungsbilanz-kartoffeln) | 1991–2025 |
-| Destatis | [Agricultural Production Statistics](https://genesis.destatis.de/datenbank/online/url/fb99c6a2) | 2010–2026 |
-| Destatis | [Foreign Trade Statistics](https://genesis.destatis.de/datenbank/online/url/aeb0bf5d) | 2008–2025 |
-| Destatis | [Agricultural Price Indices](https://genesis.destatis.de/datenbank/online/url/465076c8) | 1991–2026 |
-| BMELH | [Agricultural Producer Prices](https://bmel-statistik.de/preise/absolute-agrarpreise) | 2009–2024 |
-| FAOSTAT | [Agricultural Producer Prices](https://www.fao.org/faostat/en/#data/PP) | 1991–2026 |
-| Destatis | [Agricultural Input Price Indices](https://genesis.destatis.de/datenbank/online/url/a049c6fc) | 1991–2026 |
 
 *Note: Data availability and reporting periods vary by source and indicator. All sources are publicly accessible through the respective institutions.*
 
