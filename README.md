@@ -80,18 +80,11 @@ The project uses publicly available statistical data from official national and 
 ```text
 Portfolio_Project_Agriculture/
 ├── analysis/
-│   └── 01_stage1_supply_balance_physical_market_resilience.ipynb
 ├── dashboard/
-│   ├── assets/
-│   ├── data/
-│   ├── app.py
-│   ├── README.md
-│   └── requirements.txt
 ├── data/
 │   ├── raw/
 │   └── processed/
 ├── docs/
-│   └── README_01_stage1_supply_balance_physical_market_resilience.md
 ├── images/
 ├── reports/
 ├── src/
